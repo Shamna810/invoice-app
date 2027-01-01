@@ -1,0 +1,5 @@
+ID,supplier,orderedQty,receivedQty,billedQty,orderedPrice,billedPrice
+1,Chennai Furniture,10,8,10,1000,1000
+2,Metro Supplies,5,5,5,500,550
+3,Star Traders,20,20,25,300,300
+4,Apex Office,15,12,12,200,202
