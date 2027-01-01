@@ -8,7 +8,10 @@ Built with SAP CAP (Node.js), SQLite and a Fiori elements preview.
 Uses sample data.
 
 ## Run
+```
+npm install -g @sap/cds-dk
 npm install
 cds watch
+```
 
 ![Screenshot](screenshot.png)
