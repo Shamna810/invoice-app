@@ -6,6 +6,7 @@ Flags supplier invoices with mismatches:
 
 Built with SAP CAP (Node.js), SQLite and a Fiori elements preview.
 Uses sample data.
+Data is split into purchase orders, goods receipts and invoices (one receipt per order).
 
 ## Run
 ```
